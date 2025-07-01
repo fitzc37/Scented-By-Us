@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scented By Us – Fabric Conditioner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      background: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      animation: slideDown 1s ease forwards;
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-100%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    header h1 {
+      color: #6a1b9a;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #6a1b9a;
+      font-weight: 500;
+      position: relative;
+    }
+    nav a::after {
+      content: "";
+      display: block;
+      height: 2px;
+      background: #6a1b9a;
+      transition: width 0.3s;
+      width: 0;
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(to right, #f3e5f5, #ffffff);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .hero-text {
+      max-width: 50%;
+      animation: fadeInLeft 1.5s ease;
+    }
+    .hero-text h2 {
+      font-size: 3rem;
+      color: #4a148c;
+    }
+    .hero-text p {
+      margin: 1rem 0;
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    .hero img {
+      width: 40%;
+      border-radius: 1rem;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .products {
+      padding: 2rem;
+      text-align: center;
+    }
+    .products h3 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #4a148c;
+      animation: fadeInUp 1.5s ease forwards;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      padding: 0 2rem;
+    }
+    .product {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 1rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      transform: translateY(20px);
+      opacity: 0;
+      animation: fadeInUp 0.8s ease forwards;
+      animation-delay: 0.3s;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 0.5rem;
+      transition: transform 0.4s ease;
+    }
+    .product:hover img {
+      transform: scale(1.05);
+    }
+    .product h4 {
+      margin-top: 0.5rem;
+      color: #6a1b9a;
+    }
+    .footer {
+      padding: 2rem;
+      text-align: center;
+      background: #6a1b9a;
+      color: #fff;
+      margin-top: 4rem;
+      animation: fadeIn 2s ease;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 1.5rem;
+      background: #6a1b9a;
+      color: white;
+      border-radius: 2rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+    .cta-button:hover {
+      background: #4a0072;
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Scented By Us</h1>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Softness that speaks your scent</h2>
+      <p>Discover our luxurious fabric conditioners infused with natural fragrances like lavender, lemon, and olive to elevate your laundry experience.</p>
+      <a href="#products" class="cta-button">Explore Products</a>
+    </div>
+    <img src="20250701_1059_Colorful Fragrance Bottles_remix_01jz2fvsk6fbcta4jg769jcnev.png" alt="Scented By Us Bottles" />
+  </section>
+
+  <section class="products" id="products">
+    <h3>Our Fragrances</h3>
+    <div class="product-grid">
+      <div class="product">
+        <img src="Scented by us.png" alt="Lavender" />
+        <h4>Lavender Calm</h4>
+      </div>
+      <div class="product">
+        <img src="20250701_1059_Colorful Fragrance Bottles_remix_01jz2fvsk5eks85wcs9cknjj9d.png" alt="Lemon" />
+        <h4>Lemon Zest</h4>
+      </div>
+      <div class="product">
+        <img src="20250701_1120_Olive Bliss Bottle_remix_01jz2h2f2dfdzsdg5rpczswc4c.png" alt="Olive" />
+        <h4>Olive Bliss</h4>
+      </div>
+      <div class="product">
+        <img src="20250701_1124_Rose-Toned Bottle_remix_01jz2h9ygbf7abtn5041en2nvy.png" alt="Rose" />
+        <h4>Rose Touch</h4>
+      </div>
+      <div class="product">
+        <img src="20250701_1128_Ocean Breeze Bottle_remix_01jz2hfenpehdvkxa63gxd5pxm.png" alt="Ocean Breeze" />
+        <h4>Ocean Breeze</h4>
+      </div>
+    </div>
+  </section>
+
+  <section class="footer" id="contact">
+    <p>Contact us at <strong>Fitzc37@gmail.com</strong></p>
+    <p>&copy; 2025 Scented By Us. All rights reserved.</p>
+    <p>Follow us on <a href="https://www.instagram.com/f.i.t.z._/">Instagram</a> | <a href="https://www.facebook.com/fitz.charles.31">Facebook</a> | <a href="#">Twitter</a></p>
+    <p>call us on 
+        <strong>+254 736 277 166</strong>
+        <strong>+254 715 978 623</strong>
+    </p>
+    <p><em>!Door to door delivery available!</em></p>
+  </section>
+</body>
+</html>
